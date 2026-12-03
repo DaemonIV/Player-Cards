@@ -12,16 +12,24 @@ img = Image.open('blank.png')
 #put image last
 draw = ImageDraw.Draw(img)
 
+#===========================gathering information =========================
+
+config = open("config.txt")
+player_list_file = open("player_list.txt")
+
+player_name_list = []
+
+for x in player_list_file:
+    player_name_list.append(player_list_file.readline(x))
+
+print(player_name_list)
+
+
 # ========================== USERNAME AND USER INPUTS ==========================
 
 
-user_input_font = 0
-user_input_colour = ""
-user_input_font_size = 99
-user_input_username = ""
 
-player_list_uuid = []
-player_list_name = []
+
 csv_data = pd.read_csv('playerlist.csv')
 player_list_uuid = csv_data['UUID'].tolist()
 
