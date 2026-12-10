@@ -95,7 +95,7 @@ def generate_player_card(user_input_username, user_input_font, user_input_colour
 
     skin = Image.open("player_skin.png")
 
-    x = 1920 - skin.width - 10
+    x = int((img.width - skin.width) / 2)
     y = int((1080 - skin.height) / 2)
 
     x0 = x - 10
