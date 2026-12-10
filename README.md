@@ -2,7 +2,7 @@ Free Minecraft player card generator! This tool is perfect for hosts making solo
 The tutorial is on Windows 11, so if you are on mac or linux, you are on your own on downloading python. The program itself should work.
 Watch this video here for a tutorial, otherwise read below:
 
-https:youtube ect
+Youtube video tutorial: https://youtu.be/_TeqGOoS2Fc
 
 DOWNLOADING PYTHON
 
