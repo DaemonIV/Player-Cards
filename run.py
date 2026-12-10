@@ -97,6 +97,7 @@ def generate_player_card(user_input_username, user_input_font, user_input_colour
 
     x = int((img.width - skin.width) / 2)
     y = int((1080 - skin.height) / 2)
+    y = y + 15
 
     x0 = x - 10
     y0 = y - 10
@@ -116,9 +117,9 @@ def generate_player_card(user_input_username, user_input_font, user_input_colour
     y = img.height / 1.1 - user_input_font_size / 2
 
     x0 = x - 10
-    y0 = y
+    y0 = y - 2
     x1 = x + text_length + 5
-    y1 = y + user_input_font_size + 5
+    y1 = y + user_input_font_size + 2
 
     IMG_Name_Rec = ImageDraw.Draw(img)
     IMG_Name_Rec.rounded_rectangle([(x0, y0), (x1, y1)], radius=15, fill=(0, 0, 0, 100), outline=None, width=1, corners=None)
