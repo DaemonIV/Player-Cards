@@ -1,0 +1,5 @@
+Pose (random, default, marching, walking, crouching, crossed, criss_cross, ultimate, isometric, head, cheering, relaxing, trudging, cowering, pointing, lunging, dungeons, facepalm, sleeping, dead, archer, kicking, mojavatar, reading, high_ground, clown, bitzel, pixel, ornament, profile)
+Font file name
+Hex text colour
+Text size (100-255)
+Number (True or false)
