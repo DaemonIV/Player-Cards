@@ -36,6 +36,8 @@ On the sixth is whether you want each file to open automatically
 
 After setting up the config.txt to your liking, open player_list.txt. In here, put all the names of the players you want. In there, there are already 2 usernames. They do not need to be case sensitive to work, however it will effect the result.
 
+You may change the background to whatever you want, just rename it to background.png. Any images that aren't 1920*1080 may break.
+
 Once everything is completed, it'll be in the results folder. If any skins are incorrect, check the error.txt to see whether the API is down or if the username you typed is incorrect.
 
 Enjoy <3
