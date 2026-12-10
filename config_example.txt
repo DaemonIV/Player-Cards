@@ -3,3 +3,4 @@ Font file name
 Hex text colour
 Text size (100-255)
 Number (True or false)
+Does it open (True or false) RECOMMENDED TO FALSE IF YOU HAVE A SLOW PC
